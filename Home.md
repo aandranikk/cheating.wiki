@@ -38,7 +38,7 @@
         , m_model(m_dataManager)  
     {}`  
 заменить _FileDataManager(QDir::current().absolutePath() + "/FileDataManagerDir")_ на свою реализацию AbstractDataManager  
-инициация в BackEnd::run()  
+инициализация в BackEnd::run()  
 
 ***
 
